@@ -1,0 +1,39 @@
+name: dazhars_marketplace
+description: "D'Azhars B2B & B2C Web Marketplace"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Versi SDK bisa menyesuaikan dengan yang ada di komputer lu
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # --- PACKAGE INTI MARKETPLACE ---
+  # 1. Supabase untuk koneksi ke database backend
+  supabase_flutter: ^2.5.0 
+  
+  # 2. Riverpod untuk State Management (Sesuai update V2)
+  flutter_riverpod: ^2.5.1
+  
+  # 3. GoRouter untuk navigasi URL di web
+  go_router: ^14.1.4
+  
+  # 4. Dotenv untuk membaca file .env (menyembunyikan URL & Key)
+  flutter_dotenv: ^5.1.0
+  
+  # (Opsional tapi disarankan) Untuk format mata uang Rupiah nanti
+  intl: ^0.19.0 
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Wajib daftarkan file .env di sini agar bisa dibaca oleh aplikasi
+  assets:
+    - .env
